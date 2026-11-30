@@ -52,8 +52,17 @@ def ssml(paras):
     body='<break time="700ms"/>'.join(pronounce(html.escape(p,quote=False)) for p in paras)
     return ('<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US">'
             f'<voice name="{VOICE}" parameters="enhancePronunciation=true">{body}</voice></speak>')
+def speech_key():
+    key=(os.environ.get("AZURE_SPEECH_KEY") or "").strip()
+    if not key:
+        p="/home/box/.config/india-news-now/azure-speech-key"
+        if os.path.isfile(p):
+            with open(p,encoding="utf-8") as f: key=f.read().strip()
+    if not key:
+        raise SystemExit("AZURE_SPEECH_KEY is missing. Set the environment variable or write the key to /home/box/.config/india-news-now/azure-speech-key")
+    return key
 def tts(text_ssml,out):
-    key=os.environ["AZURE_SPEECH_KEY"]
+    key=speech_key()
     for i in range(6):
         req=urllib.request.Request(ENDPOINT,data=text_ssml.encode(),method="POST",headers={
             "Ocp-Apim-Subscription-Key":key,"Content-Type":"application/ssml+xml",
