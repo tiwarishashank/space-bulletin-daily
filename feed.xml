@@ -10,7 +10,7 @@
   <podcast:updateFrequency rrule="FREQ=WEEKLY;BYDAY=SA">Weekly</podcast:updateFrequency>
   <language>en-us</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sun, 29 Nov 2026 18:49:18 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 14:48:02 +0000</lastBuildDate>
   <itunes:author>Space Bulletin Weekly</itunes:author>
   <itunes:owner><itunes:name>Space Bulletin Weekly</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://tiwarishashank.github.io/space-bulletin-daily/cover-weekly.jpg"/>
@@ -18,6 +18,17 @@
   <itunes:category text="Science"><itunes:category text="Astronomy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Space Bulletin Weekly – Saturday, December 5, 2026</title>
+    <description>Amazon has placed what SpaceNews calls what may be the largest commercial launch order in history. Amazon is buying one hundred twenty additional New Glenn launches from Blue Origin for the second generation of its Amazon Leo satellite network. Amazon says the deal is enough for more than five thousand second-generation satellites, with flights starting in 2029, and that it more than doubles its c…</description>
+    <itunes:summary>Amazon has placed what SpaceNews calls what may be the largest commercial launch order in history. Amazon is buying one hundred twenty additional New Glenn launches from Blue Origin for the second generation of its Amazon Leo satellite network. Amazon says the deal is enough for more than five thousand second-generation satellites, with flights starting in 2029, and that it more than doubles its c…</itunes:summary>
+    <guid isPermaLink="false">space-bulletin-daily-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 06:47:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/space-bulletin-daily/episodes/2026-12-05.mp3" length="3483315" type="audio/mpeg"/>
+    <itunes:duration>00:04:50</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Space Bulletin Weekly – Saturday, November 28, 2026</title>
     <description>The Federal Communications Commission has cleared SpaceX to build an orbital computing network of unprecedented size. SpaceNews reports the FCC authorized SpaceX on November twenty-fifth to deploy up to one million orbital data center satellites, rejecting calls to block it. Spaceflight Now reports the system, called Starmind, must have its first satellite in orbit by November twenty-fifth, 2033, …</description>
